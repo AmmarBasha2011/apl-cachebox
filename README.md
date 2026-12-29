@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة cachebox للغة APL
 
 مكتبة cachebox للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cachebox`.
